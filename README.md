@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WildGuard 🌿
 
 **AI-Powered Voice Verification for Wildlife Conservation**
@@ -149,3 +150,6 @@ The app includes demo data and quick login buttons. No backend required for demo
 ---
 
 Built for the Wildlife Conservation Hackathon · Powered by Detectif.ai
+=======
+# WildGuard
+>>>>>>> a73a3308687a9fd4286c93633cffc4ada0d756c5
