@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #006e0c;
+  --primary-dark: #004b08;
+  --primary-light: #2e8b45;
+  --bg-light: #e8f3e8;
+  --bg-page: #f5f7f3;
+  --text: #17251a;
+  --warning: #e5a000;
+  --danger: #d94242;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text);
+}
+
+.btn-primary {
+  @apply bg-[#006e0c] text-white px-5 py-2.5 rounded-lg font-medium hover:bg-[#004b08] transition-colors duration-200 inline-flex items-center gap-2;
+}
+
+.btn-secondary {
+  @apply border border-[#006e0c] text-[#006e0c] px-5 py-2.5 rounded-lg font-medium hover:bg-[#e8f3e8] transition-colors duration-200 inline-flex items-center gap-2;
+}
+
+.btn-danger {
+  @apply bg-[#d94242] text-white px-4 py-2 rounded-lg font-medium hover:bg-red-700 transition-colors duration-200 inline-flex items-center gap-2;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-6;
+}
+
+.badge-green {
+  @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-[#e8f3e8] text-[#006e0c];
+}
+
+.badge-yellow {
+  @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-700;
+}
+
+.badge-red {
+  @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-red-50 text-red-700;
+}
+
+.badge-gray {
+  @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-600;
+}
+
+.sidebar-link {
+  @apply flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium text-gray-600 hover:bg-[#e8f3e8] hover:text-[#006e0c] transition-all duration-150 cursor-pointer;
+}
+
+.sidebar-link.active {
+  @apply bg-[#006e0c] text-white;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+  @apply w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#006e0c] focus:border-transparent transition-all;
+}

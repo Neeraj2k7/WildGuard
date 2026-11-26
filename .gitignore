@@ -1,0 +1,19 @@
+# Python backend
+wildguard-backend/venv/
+wildguard-backend/__pycache__/
+wildguard-backend/*.pyc
+wildguard-backend/*.pyo
+wildguard-backend/.env
+wildguard-backend/wildguard.db
+wildguard-backend/audio_files/
+
+# Node / Frontend
+wildguard-frontend/node_modules/
+wildguard-frontend/dist/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
